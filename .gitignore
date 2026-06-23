@@ -1,0 +1,24 @@
+# Large sequencing files
+*.bam
+*.bai
+*.fastq.gz
+*.fq.gz
+*.bw
+*.bedGraph
+*.sorted.bedGraph
+*.bdg
+
+# Large tables
+MoPh7_cpg_methylation_values.tsv.gz
+
+# Intermediate MACS3
+*_control_lambda*
+*_treat_pileup*
+*_FE_FE*
+*_FE.sorted*
+
+# System
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
